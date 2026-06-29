@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>My Image Gallery</h1>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+        <input type="text" id="search-input" placeholder="Search images...">
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="gallery">Galleries</button>
+            <button class="filter-btn" data-category="art">Artworks</button>
+            <button class="filter-btn" data-category="people">People</button>
+        </div>
+
+        <input type="file" id="image-upload" accept="image/*" multiple>
+
+        <div class="gallery">
+            <img src="https://gallery6islamabad.com/cdn/shop/files/DSC_1952_6275c1c3-a630-40d2-8af4-5098043c4329.jpg?v=1740734140&width=3840"
+                width="200" data-category="gallery" alt="white gallery room with paintings">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnvSySgWU05ZFO9uNYbf2ezWNdTqqZCdExrQ&s"
+                width="200" data-category="art" alt="horse painting golden frame">
+            <img src="https://t4.ftcdn.net/jpg/03/05/16/57/360_F_305165781_MLLUnw5VvmVDCpS3AVsK8lvrAX8Ydgeq.jpg"
+                width="200" data-category="gallery" alt="white blank frames">
+            <img src="https://media.gettyimages.com/id/2190551821/photo/two-people-discussing-artworks-in-a-contemporary-art-gallery-exhibit.jpg?s=612x612&w=gi&k=20&c=UsMiKECG78Dj4nyaCZwHSWETSwQiNuMiz1YcCn3sOZA="
+                width="200" data-category="art" alt="artwork hanging on the wall">
+            <img src="https://www.library.gov.au/sites/default/files/styles/hero_banner_mobile/public/images/2025-03/treasures-gallery-back-room-ellis-rowan-family-2024-09-09-2-banner.jpg?h=32ce6c53&itok=sJxPhbk0"
+                width="200" data-category="people" alt="peoples are happy in gallery">
+            <img src="https://t3.ftcdn.net/jpg/09/45/39/16/360_F_945391679_OsLSOKAcKI6UQ02XFgAGBvvB3dfKIpg8.jpg"
+                width="200" data-category="art" alt="art work hanging on the wall">
+
+            <img src="https://images.unsplash.com/photo-1565799515768-2dcfd834625c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGFydCUyMGdhbGxlcnl8ZW58MHx8MHx8fDA%3D"
+                width="200" data-category="gallery" alt="pics hanging on the wall">
+
+            <img src="https://media.burford.co.uk/images/Gallery_2021_DSC_1265_edit.width-1440_A0WXLo4N2bwqjnsh.jpg"
+                width="200" data-category="art" alt="blak artwork">
+
+            <img src="https://www.dglam.org.uk/wp-content/uploads/2023/09/WEB-JPM23-3099.jpg" width="200"
+                data-category="gallery" alt="pics hanging on the wall">
+
+            <img src="https://brightonmuseums.org.uk/wp-content/uploads/2025/03/Centrall-Gallery-1024.jpg" width="200"
+                data-category="gallery" alt="beautiful gallery">
+
+            <img src="https://thumbs.dreamstime.com/b/group-happy-young-people-isolated-white-background-52734245.jpg"
+                width="200" data-category="people" alt="boys and girls with tumbs-up">
+
+            <img src="https://images.pexels.com/photos/34362119/pexels-photo-34362119/free-photo-of-modern-art-gallery-corridor-with-sculptures.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                width="200" data-category="gallery" alt="view of house gallery">
+
+            <img src="https://i.pinimg.com/originals/8d/45/5b/8d455b6e3ae0d090a2fc4d5e582eda1b.jpg?nii=t" width="200"
+                data-category="gallery" alt="pics hanging on the wall">
+
+            <img src="https://www.gallery.ca/sites/default/files/styles/ngc_crop__480px_4x3/public/teaser-guided-gallery-tour.jpg?itok=_894xaLR&timestamp=1782409565"
+                width="200" data-category="people" alt="peoples are happy in gallery">
+
+            <img src="https://hips.hearstapps.com/hmg-prod/images/gallery-wall-photo-wall-64989ac5e20ea.jpg?crop=1.00xw:0.734xh;0,0&resize=640:*"
+                width="200" data-category="gallery" alt="handwritten artwork">
+
+            <img src="https://img.drz.lazcdn.com/static/pk/p/18445a715510d40c050a4823c9deee2a.jpg_720x720q80.jpg"
+                width="200" data-category="art" alt="people dancing in art">
+
+
+            <img src="https://drfaseeh.wordpress.com/wp-content/uploads/2017/09/wp-image-230528230.jpg?w=840"
+                width="200" data-category="people" alt="peoples in images">
+
+            <img src="https://sheldonartmuseum.org/sites/unl.edu.sheldon/files/images/exhibitions/small/Sheldon%2002788%202-2%20Large.jpeg"
+                width="200" data-category="art" alt="pics hanging on the wall">
+
+            <img src="https://png.pngtree.com/thumb_back/fh260/background/20250506/pngtree-professional-team-of-business-people-in-formal-attire-image_17245984.jpg"
+                width="200" data-category="people" alt="office workers">
+
+            <img src="https://hips.hearstapps.com/hmg-prod/images/pwmov-20240911-01946-r2-large-696129e7e664b.jpeg?crop=1xw:1xh;center,top&resize=980:*"
+                width="200" data-category="people" alt="people are happy in gallery">
+
+            <img src="https://rhythmartgallery.com/wp-content/uploads/2022/11/Rhythm-Art-Team-Mulchand-Gala-Bhavya-Gala-Rutu-Chheda-Gala.jpg"
+                width="200" data-category="people" alt="peoples are happy in gallery">
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn" id="close-btn">&times;</span>
+        <span class="prev-btn" id="prev-btn">&#10094;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <span class="next-btn" id="next-btn">&#10095;</span>
+        <div class="counter" id="counter"></div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
